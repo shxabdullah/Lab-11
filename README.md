@@ -1,6 +1,6 @@
 # North & Pine E-Commerce Store
 
-North & Pine is a full-stack university e-commerce project. The existing Vinext/Next.js storefront loads products from a beginner-friendly NestJS REST API, keeps the shopping cart in browser storage, and submits complete single- or multi-item orders to the backend.
+North & Pine is a full-stack university e-commerce project. The React storefront loads products from a NestJS REST API, manages the shopping cart and checkout with React state, persists cart quantities in browser storage, and submits single- or multi-item orders to the backend.
 
 ## Technologies
 
@@ -13,9 +13,9 @@ North & Pine is a full-stack university e-commerce project. The existing Vinext/
 ```text
 .
 ├── frontend/              # Vinext storefront and same-origin Nest API proxy
-│   ├── app/               # Next routes, layout, and session helper
+│   ├── app/               # Next routes, React storefront, and session helper
 │   ├── lib/               # Nest proxy and connector support
-│   ├── public/            # Store HTML, JavaScript, styles, images, Bootstrap
+│   ├── public/            # Store styles, images, and Bootstrap
 │   ├── scripts/           # Vinext/Sites development and build helpers
 │   └── worker/            # Cloudflare Worker entry point
 ├── backend/               # NestJS API
@@ -71,7 +71,6 @@ See [backend/README.md](backend/README.md) for request examples and response beh
 
 ```powershell
 cd frontend
-node --check public\assets\app.js
 npm.cmd run lint
 npm.cmd run build
 
